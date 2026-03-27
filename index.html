@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Incidenty</title>
+</head>
+<body>
+    <div class="block">
+        <h1>Nahlášení incidentu</h1>
+        <form id="form">
+            <div class="form-block">
+                <label for="name">Jméno</label>
+                <input type="text" id="name">
+            </div>
+            <div class="form-block">
+                <label for="email">Email</label>
+                <input type="text" id="email">
+            </div>
+
+            <div class="form-block">
+                <label for="category">Kategorie</label>
+                <select id="category">
+                    <option value="">vyber kategorii</option>
+                    <option value="Požár">Požár</option>
+                    <option value="Vandalismus">Vandalismus</option>
+                    <option value="Špatné parkování">Špatné parkování</option>
+                    <option value="Nepořádek">Nepořádek</option>
+                </select>
+            </div>
+                <div class="form-block">
+                <label for="place">Místo</label><br>
+                <input type="text" id="place">
+            </div>
+
+            <div class="form-block">
+                <label for="popis">Popis</label><br>
+                <textarea id="popis" rows="5"></textarea>
+            </div>
+
+            <div class="form-block">
+                <label for="image">Fotka</label><br>
+                <input type="file" id="image" accept="image/jpeg,image/png,image/webp" multiple>
+            </div>
+
+            <div id="preview"></div>
+            <div class="button-block">
+                <button type="button" id="saveButton">Ulozit Lokalne</button>
+                <button type="button" id="sendButton">Odeslat</button>
+            </div>
+            
+        </form>
+    </div>
+
+    <div class="block">
+        <h1>Operátorská část</h1>
+
+        <div class="form-block">
+            <label for="searchInput">Vyhledávání</label>
+            <input type="text" id="searchInput" list="incidentSuggestions" placeholder="jméno, místo, čas...">
+            <datalist id="incidentSuggestions"></datalist>
+        </div>
+
+        <div class="button-block">
+            <button type="button" id="loadIncidentsBtn">Načíst incidenty</button>
+            <button id="toggleBtn" type="button">Zobrazit vše</button>
+        </div>
+
+        <div class="incident-list", id="incidentList">
+
+        </div>
+
+        
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

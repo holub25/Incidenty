@@ -1,0 +1,156 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightpink;
+    margin: 0;
+}
+
+.block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    margin: 50px auto;
+    background-color: lightcoral;
+    padding: 20px;
+    border-radius: 10px;
+}
+form{
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    font-weight: bold;
+}
+
+.form-block{
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: lime;
+}
+.button-block{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+}
+#preview img {
+    width: 100%;
+    height: 40vh;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f3f3f3;
+}
+
+#searchInput {
+    width: 100%;
+}
+
+.incident-list{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.incident-card{
+    display: flex;
+    gap: 15px;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    align-items: flex-start;
+
+}
+
+.incident-left{
+    flex-shrink: 0;
+}
+
+.incident-image{
+    width: 140px;
+    height: 110px;
+    object-fit:cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.no-image-box{
+    width: 140px;
+    height: 110px;
+    background-color: gray;
+    color: darkgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.incident-right{
+    flex:1;
+}
+.incident-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.incident-top h3{
+    margin: 0;
+    font-size: 20px;
+}
+.incident-category{
+    background: lightpink;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+.incident-right p{
+    margin: 6px 0;
+}
